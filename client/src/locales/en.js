@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -125,7 +126,46 @@ export default {
       totalValue: 'Total Value',
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
-      actualDelivery: 'Actual Delivery'
+      actualDelivery: 'Actual Delivery',
+      leadTime: 'Lead Time'
+    },
+    submittedOrders: 'Submitted Orders',
+    leadTimeDays: '{days} days'
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan restock orders from the demand forecast within your budget',
+    budget: 'Available Budget',
+    of: 'of',
+    selectedTotal: 'Selected Total',
+    recommendedCount: 'Recommended',
+    overBudgetCount: 'Over Budget',
+    recommendations: 'Restock Recommendations',
+    recommended: 'Recommended',
+    overBudget: 'Over Budget',
+    placeOrder: 'Place Order',
+    placingOrder: 'Submitting…',
+    orderPlaced: 'Restock order {orderNumber} submitted',
+    skipped: 'forecast item(s) skipped — no matching inventory',
+    empty: 'No restock recommendations available',
+    table: {
+      urgency: '#',
+      sku: 'SKU',
+      name: 'Item',
+      category: 'Category',
+      trend: 'Trend',
+      gap: 'Forecast Gap',
+      qty: 'Restock Qty',
+      unitCost: 'Unit Cost',
+      cost: 'Cost',
+      status: 'Status'
+    },
+    trend: {
+      increasing: 'Increasing',
+      stable: 'Stable',
+      decreasing: 'Decreasing'
     }
   },
 
@@ -204,6 +244,7 @@ export default {
     shipped: 'Shipped',
     processing: 'Processing',
     backordered: 'Backordered',
+    submitted: 'Submitted',
     inStock: 'In Stock',
     lowStock: 'Low Stock',
     adequate: 'Adequate'

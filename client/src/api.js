@@ -102,5 +102,15 @@ export const api = {
   async getPurchaseOrderByBacklogItem(backlogItemId) {
     const response = await axios.get(`${API_BASE_URL}/purchase-orders/${backlogItemId}`)
     return response.data
+  },
+
+  async getRestockRecommendations() {
+    const response = await axios.get(`${API_BASE_URL}/restock/recommendations`)
+    return response.data
+  },
+
+  async placeRestockOrder(orderData) {
+    const response = await axios.post(`${API_BASE_URL}/restock/order`, orderData)
+    return response.data
   }
 }
